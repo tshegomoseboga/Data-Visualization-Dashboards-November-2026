@@ -1,6 +1,6 @@
 # Bright Coffee Shop — Sales Performance & Store Analytics
 
-Prepared by: Tshegofatso for the  (CEO of Bright Coffee Shop)
+Prepared by: Tshegofatso for the (CEO of Bright Coffee Shop)
 Analysis Period: January 2023 – June 2023
 Store Locations: Hell's Kitchen, Astoria, Lower Manhattan
 
@@ -8,7 +8,7 @@ Store Locations: Hell's Kitchen, Astoria, Lower Manhattan
 
 This project analyzes six months of sales data for Bright Coffee Shop across three New York City locations using different dashboard tools. The analysis focuses on monthly revenue growth, peak customer hours,  top-performing product categories, and store-level comparisons to help guide staffing, inventory, and promotional decisions.
 
-## Live Dashboard (lovable)
+## Live Dashboard (lovable) - https://your-company-compass.lovable.app/showcase
 
 ## Tools Used
 
@@ -51,18 +51,20 @@ This project analyzes six months of sales data for Bright Coffee Shop across thr
 
 ## Repository Structure
 
-0_Data - Case Study + Original Dataset Jan - June 2023
-1_GoogleSheets - Dashboard in Google Sheets
-2_Excel - Dashboard in Excel
-3_Databricks - Dashboard in Databricks
-4_DataStudio - Dashboard in Looker Studio
-5_PowerBI - Dashboard in Power BI
-6_Lovable - Link to Lovable dashboard
-7_Presentation - Executive presentation Slides (Canva)
-README.md - Project overview, insights and recommendations
+Bright Coffee Shop dashboard - All dashboards and presentation
+-1_GoogleSheets - Dashboard in Google Sheets
+-2_Excel - Dashboard in Excel
+-3_Databricks - Dashboard in Databricks
+-4_DataStudio - Dashboard in Looker Studio
+-5_PowerBI - Dashboard in Power BI
+-7_Presentation - Executive presentation Slides (Canva)
 
-
-
+-6_Lovable_Dashboard.docx - Lovable dashboard link
+  https://your-company-compass.lovable.app/showcase
+  
+- Bright-Coffee-Shop-Case-Study
+  
+- Bright_Coffee_Shop_Sales_Data.csv - Sales Data
 
 
 
