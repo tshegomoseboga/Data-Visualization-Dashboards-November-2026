@@ -44,8 +44,9 @@ This project analyzes six months of sales data for Bright Coffee Shop across thr
 
 ## Recommendation
 
-• Adjust Shift Schedules: Add extra workers  during the 9:00 AM – 12 pm to keep wait times low.
-• Launch Afternoon Combos: Offer discounted coffee and pastry bundles between 2:00 PM and 5:00 PM to lift mid-afternoon sales.
+• Adjust Shift Schedules: Add extra workers  during the 9:00 AM – 12 pm to keep wait times low and keep bestsellers in stock.
+• Improve the Customer Experience : Stock of best sellers must always be ready during the 9AM-12PM Peak to avoid running out and losing      out on sales.
+• Boost Night Sales : Sales drop to only $3K after 8:00 PM, so offer an evening combo, loyalty discount and happy hour after 6:00 PM to      bring customers back
 • Promote Cold & Seasonal Drinks: Build on the spring-to-summer sales momentum by highlighting iced beverages and seasonal specials.
 • Match Stock to Store Traffic: Adjust daily bakery and supply orders based on each location's weekday and weekend demand patterns.
 
