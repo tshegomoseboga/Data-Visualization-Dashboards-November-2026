@@ -1,16 +1,16 @@
-Bright Coffee Shop — Sales Performance & Store Analytics
+# Bright Coffee Shop — Sales Performance & Store Analytics
 
-Prepared by: Tshegofatso for the  (CEO, Bright Coffee Shop)
+Prepared by: Tshegofatso for the  (CEO of Bright Coffee Shop)
 Analysis Period: January 2023 – June 2023
 Store Locations: Hell's Kitchen, Astoria, Lower Manhattan
 
-About this Project
+## About this Project
 
-This project analyzes six months of sales data for Bright Coffee Shop across three New York City locations. The analysis focuses on monthly revenue growth, peak customer hours, peak day, top-performing product categories, and store-level comparisons to help guide staffing, inventory, and promotional decisions.
+This project analyzes six months of sales data for Bright Coffee Shop across three New York City locations using different dashboard tools. The analysis focuses on monthly revenue growth, peak customer hours,  top-performing product categories, and store-level comparisons to help guide staffing, inventory, and promotional decisions.
 
-Live Dashboard (lovable)
+## Live Dashboard (lovable)
 
-Tools Used
+## Tools Used
 
 • Google Sheets
 • Excel
@@ -20,34 +20,50 @@ Tools Used
 • Lovable
 • Canva
 
-Revenue & Sales Growth
+## Revenue & Sales Growth
 
 • Total Revenue: Approximately $713K generated from roughly 149K items sold during the first half of 2023.
 • Steady Monthly Growth: Sales increased consistently from January through June at an average rate of 6.1% month-over-month.
 
-Product Category Performance
+## Product Category Performance
 
-• Coffee & Tea: Core beverages bring in the majority of total revenue and daily customer traffic.
-• Bakery & Add-Ons: Pastries and retail items perform best when paired with morning drink orders.
+• Coffee is our top seller at $273K, Followed by Tea at $200K.Bakery ($86K) and  Drinking Chocolate ($75k) also perform well, while
+  Packaged Chocolate ($4K) and Flavor's ($9K) sell the least.
+• This means we should stock more Coffee and Tea, and promote Bakery together with Coffee to increase sales.
 
-Peak Hours & Weekly Patterns
+## Peak Hours, Peak days & Weekly Patterns
 
 • Morning Rush (9:00 AM – 12:00 PM): The busiest window of the day across all stores, driven by morning commuters.
-• Late evening  Slowdown (8PM): Transaction volume dips noticeably in the late evening across every branch.
-• Weekday vs. Weekend  :Sales are high during the week and keep increasing, but sales slowdown on weekends.
+• Late evening  slowdown (8PM): Transaction volume drops sharply in the late evening across every branch.
+• Weekday vs. Weekend: Sales are high during the week and keep increasing, but sales slowdown on weekends.
 
-Store Comparisons
+## Store Comparisons
 
-• Hell's Kitchen & Astoria: Lead in overall revenue and order volume with strong repeat business unlike 
-• Lower Manhattan.
+• Hell's Kitchen & Astoria: Lead in overall revenue and order volume with strong repeat business. Lower Manhattan Has the lowest sales. 
 
-Recommendations
+
+## Recommendation
 
 • Adjust Shift Schedules: Add extra workers  during the 9:00 AM – 12 pm to keep wait times low.
 • Launch Afternoon Combos: Offer discounted coffee and pastry bundles between 2:00 PM and 5:00 PM to lift mid-afternoon sales.
 • Promote Cold & Seasonal Drinks: Build on the spring-to-summer sales momentum by highlighting iced beverages and seasonal specials.
 • Match Stock to Store Traffic: Adjust daily bakery and supply orders based on each location's weekday and weekend demand patterns.
 
-Repository Structure
+## Repository Structure
 
-If you share your exact links or the list of files in your GitHub folder, I can customize this draft so you can paste it without editing a thing.
+0_
+1_GoogleSheets - Dashboard in Google Sheets
+2_Excel - Dashboard in Excel
+3_Databricks - Dashboard in Databricks
+4_DataStudio - Dashboard in Looker Studio
+5_PowerBI - Dashboard in Power BI
+6_Lovable - Link to Lovable dashboard
+7_Presentation - Executive presentation Slides (Canva)
+README.md - Project overview, insights and recommendations
+
+
+
+
+
+
+
