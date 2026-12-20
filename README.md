@@ -51,7 +51,7 @@ This project analyzes six months of sales data for Bright Coffee Shop across thr
 
 ## Repository Structure
 
-0_
+0_Data - Case Study + Original Dataset Jan - June 2023
 1_GoogleSheets - Dashboard in Google Sheets
 2_Excel - Dashboard in Excel
 3_Databricks - Dashboard in Databricks
